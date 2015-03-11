@@ -3,6 +3,7 @@
 1. Scanner 
 
     a. General description
+
     b. Algorithm
     c. Automaton
 
