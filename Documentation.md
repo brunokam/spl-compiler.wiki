@@ -22,7 +22,7 @@
 
 a. General description
 
-    Scanner job is to tokenize the SPL program into tokens defined by regular expressions:
+Scanner goal is to tokenize the SPL program into tokens defined by regular expressions:
 
     < id, ….> - alpha (‘_’, alphaNum)*
     < int, ….> - [-] (digit)+
@@ -45,7 +45,7 @@ Automaton can be found
 
 a. General description
 
-Parser job is to create the Abstract Syntax Tree of a given program. Previously created token in scanner are now an input to parser.
+Parser goal is to create the Abstract Syntax Tree of a given program. Previously created token in scanner are now an input to parser.
 
 b. Automaton
 
