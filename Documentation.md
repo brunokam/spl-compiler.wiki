@@ -5,11 +5,13 @@
     a. General description
 
     b. Algorithm
+
     c. Automaton
 
 2. Parser
 
     a. General description
+
     b. Automaton
 
 3. Pretty-printer
