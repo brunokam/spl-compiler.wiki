@@ -1,5 +1,3 @@
-# SPL Documentation
-
 ### Content
 I. Scanner
     a. General target
