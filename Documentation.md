@@ -45,7 +45,7 @@ Automaton can be found
 
 a. General description
 
-Parser goal is to create the Abstract Syntax Tree of a given program. Previously created token in scanner are now an input to parser.
+Parser goal is to create the Abstract Syntax Tree of a given program. Tokens previously created by scanner are now an input to the parser.
 
 b. Automaton
 
