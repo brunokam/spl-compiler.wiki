@@ -8,11 +8,15 @@
 
     c. Automaton
 
+    d. Post processing
+
 2. Parser
 
     a. General description
 
     b. Grammar and automaton
+
+    c. Post processing
 
 3. Pretty-printer
 
