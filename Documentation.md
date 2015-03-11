@@ -2,35 +2,49 @@
 
 I. Scanner
 
-    a. General target
+    a. General description
     b. Algorithm
     c. Automaton
 
 II. Parser
-    a. 
+    a. General description
 
 III. Pretty-printer
+    a. General description
 
 ### Scanner
 
-a. General target of scanner
-    Scanner work is to tokenize the SPL program into tokens defined by regular expressions:
+a. General description
+Scanner job is to tokenize the SPL program into tokens defined by regular expressions:
 
-    < id, ….> - alpha (‘_’, alphaNum)*
-    < int, ….> - [-] (digit)+
-    < char, ….> \’ alpha \’
-    < op, ….> - ‘+’, ‘-‘, ‘*’, ‘/‘, ‘%’, ‘==‘, ‘<’, ‘>‘, ‘<=’, ‘>=‘, ‘!=’, ‘&&‘, ‘||’, ‘:’
-    < br, ….> - ‘(’, ‘)‘, ‘[’, ‘]‘, ‘{’, ‘}‘
-    < pnc, ….> - ‘,’, ‘;’
-    < fld, ….> - ‘.’
+< id, ….> - alpha (‘_’, alphaNum)*
+< int, ….> - [-] (digit)+
+< char, ….> \’ alpha \’
+< op, ….> - ‘+’, ‘-‘, ‘*’, ‘/‘, ‘%’, ‘==‘, ‘<’, ‘>‘, ‘<=’, ‘>=‘, ‘!=’, ‘&&‘, ‘||’, ‘:’
+< br, ….> - ‘(’, ‘)‘, ‘[’, ‘]‘, ‘{’, ‘}‘
+< pnc, ….> - ‘,’, ‘;’
+< fld, ….> - ‘.’
 	
 b. Algorithm
-
-    Symbols are being read one by one, added to string and changing state of the scanner automata. In the moment of transition from one final state k1 to another final state k2 where k1 is different than S, tuple <k1, string> is created and added to list of tokens. String is then cleared and algorithm follows until end of input.
+Symbols are being read one by one, added to string and changing state of the scanner automata. In the moment of transition from one final state k1 to another final state k2 where k1 is different than S, tuple <k1, string> is created and added to list of tokens. String is then cleared and algorithm follows until end of input.
 
 c. Automaton
-    Automaton can be found
+
+Automaton can be found
 [here](https://docs.google.com/spreadsheets/d/16bCeiGWaN-9hQKO--PP3hkWgq5dxPG57J4Tcq9HOkFQ/edit?usp=sharing).
 
 ### Parser
-a. 
+
+a. General description
+
+Parser job is to create the Abstract Syntax Tree of a given program. Previously created token in scanner are now an input to parser.
+
+b. Automaton
+Parser automaton is created from modified version of original SPL grammar. For this language we have created the LL(0) parser. Modified grammar and other useful information for parser automaton can be found
+[here](https://docs.google.com/document/d/1hp2WS8EDkV_txArnVo0v3uSEMpGXafwhNhwvKvo2bQA/edit?usp=sharing).
+
+### Pretty printer
+
+a. General description
+Pretty printer goal is to create new version of user's program which is nicely formatted and free of comments.
+
