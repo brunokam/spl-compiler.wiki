@@ -1,7 +1,6 @@
 ### Content
 
 I. Scanner
-
     a. General target
     b. Algorithm
     c. Automaton
@@ -12,6 +11,7 @@ III. Pretty-printer
 ### Scanner
 a. General target of scanner
     Scanner work is to tokenize the SPL program into tokens defined by regular expressions:
+
     < id, ….> - alpha (‘_’, alphaNum)*
     < int, ….> - [-] (digit)+
     < char, ….> \’ alpha \’
