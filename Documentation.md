@@ -7,9 +7,11 @@ I. Scanner
     c. Automaton
 
 II. Parser
+
     a. General description
 
 III. Pretty-printer
+
     a. General description
 
 ### Scanner
