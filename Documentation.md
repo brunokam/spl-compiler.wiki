@@ -12,7 +12,7 @@
 
     a. General description
 
-    b. Automaton
+    b. Grammar and automaton
 
 3. Pretty-printer
 
@@ -47,7 +47,7 @@ a. General description
 
 Parser goal is to create the Abstract Syntax Tree of a given program. Tokens previously created by scanner are now an input to the parser.
 
-b. Automaton
+b. Grammar and automaton
 
 Parser automaton is created from modified version of original SPL grammar. For this language we have created the LL(0) parser. Modified grammar and other useful information for parser automaton can be found
 [here](https://docs.google.com/document/d/1hp2WS8EDkV_txArnVo0v3uSEMpGXafwhNhwvKvo2bQA/edit?usp=sharing).
