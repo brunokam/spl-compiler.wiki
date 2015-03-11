@@ -2,31 +2,31 @@
 
 I. Scanner
 
-    a. General description
-    b. Algorithm
-    c. Automaton
+  a. General description
+  b. Algorithm
+  c. Automaton
 
 II. Parser
 
-    a. General description
-    b. Automaton
+  a. General description
+  b. Automaton
 
 III. Pretty-printer
 
-    a. General description
+  a. General description
 
 ### Scanner
 
 a. General description
 Scanner job is to tokenize the SPL program into tokens defined by regular expressions:
 
-< id, ….> - alpha (‘_’, alphaNum)*
-< int, ….> - [-] (digit)+
-< char, ….> \’ alpha \’
-< op, ….> - ‘+’, ‘-‘, ‘*’, ‘/‘, ‘%’, ‘==‘, ‘<’, ‘>‘, ‘<=’, ‘>=‘, ‘!=’, ‘&&‘, ‘||’, ‘:’
-< br, ….> - ‘(’, ‘)‘, ‘[’, ‘]‘, ‘{’, ‘}‘
-< pnc, ….> - ‘,’, ‘;’
-< fld, ….> - ‘.’
+    < id, ….> - alpha (‘_’, alphaNum)*
+    < int, ….> - [-] (digit)+
+    < char, ….> \’ alpha \’
+    < op, ….> - ‘+’, ‘-‘, ‘*’, ‘/‘, ‘%’, ‘==‘, ‘<’, ‘>‘, ‘<=’, ‘>=‘, ‘!=’, ‘&&‘, ‘||’, ‘:’
+    < br, ….> - ‘(’, ‘)‘, ‘[’, ‘]‘, ‘{’, ‘}‘
+    < pnc, ….> - ‘,’, ‘;’
+    < fld, ….> - ‘.’
 	
 b. Algorithm
 
