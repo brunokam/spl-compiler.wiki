@@ -1,23 +1,24 @@
 ### Content
 
-I. Scanner
+1. Scanner 
 
-  a. General description
-  b. Algorithm
-  c. Automaton
+    a. General description
+    b. Algorithm
+    c. Automaton
 
-II. Parser
+2. Parser
 
-  a. General description
-  b. Automaton
+    a. General description
+    b. Automaton
 
-III. Pretty-printer
+3. Pretty-printer
 
-  a. General description
+    a. General description
 
 ### Scanner
 
 a. General description
+
 Scanner job is to tokenize the SPL program into tokens defined by regular expressions:
 
     < id, ….> - alpha (‘_’, alphaNum)*
@@ -44,6 +45,7 @@ a. General description
 Parser job is to create the Abstract Syntax Tree of a given program. Previously created token in scanner are now an input to parser.
 
 b. Automaton
+
 Parser automaton is created from modified version of original SPL grammar. For this language we have created the LL(0) parser. Modified grammar and other useful information for parser automaton can be found
 [here](https://docs.google.com/document/d/1hp2WS8EDkV_txArnVo0v3uSEMpGXafwhNhwvKvo2bQA/edit?usp=sharing).
 
